@@ -1,0 +1,77 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="utf-8">
+    <link rel="shortcut icon" type="image/ico" href="/src/assets/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+    <title>Qubetics | Layer 1 Web3 Multi-chain Aggregator | Claim Is Live</title>
+    <link rel="icon" href="../images/favicon.ico">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#000000">
+    <meta name="description" data-rh="true" content="Qubetics: World's 1st Layer 1 Blockchain & Web3 Aggregator. Join the best crypto presale, linking Bitcoin, Ethereum, Solana via DeFi wallet & decentralized VPN (dVPN) technology.">
+    <link rel="apple-touch-icon" href="/logo192.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../images/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../images/favicon-16x16.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <link rel="manifest" href="/site.webmanifest">
+    <meta name="msapplication-TileColor" content="#da532c">
+    <link rel="manifest" href="/manifest.json">
+    <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#5bbad5">
+    <meta name="theme-color" content="#ffffff">
+
+    <meta property="og:title" content="Qubetics | Layer 1 Web3 Multi-chain Aggregator | Presale Is Live">
+    <meta property="og:site_name" content="Qubetics">
+    <meta property="og:url" content="https://www.qubetics.com">
+    <meta property="og:description" content="Qubetics: World's 1st Layer 1 Blockchain & Web3 Aggregator. Join the best crypto presale, linking Bitcoin, Ethereum, Solana via DeFi wallet & decentralized VPN (dVPN) technology.">
+    <meta property="og:type" content="product">
+    <meta property="og:image" content="../images/qubetics-small-icon.png">
+    <meta name="google-site-verification" content="zKImLryhRcIPr1bmjH3kBvky5NfEC5qPBKzw9armZcY">
+    <link rel="preload" fetchpriority="high" as="image" href="/img/layout-top-gradient-new/layout-top-gradient-new-sm.webp" type="image/webp">
+
+    <!-- Google Tag Manager -->
+    <script>
+      ;(function (w, d, s, l, i) {
+        w[l] = w[l] || []
+        w[l].push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' })
+        var f = d.getElementsByTagName(s)[0],
+          j = d.createElement(s),
+          dl = l != 'dataLayer' ? '&l=' + l : ''
+        j.async = true
+        j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl
+        f.parentNode.insertBefore(j, f)
+      })(window, document, 'script', 'dataLayer', 'GTM-PPMDRSLT')
+    </script>
+    <!-- End Google Tag Manager -->
+
+    <!-- Google tag (gtag.js) -->
+    <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-C9SFKBBQ9J"></script>
+    <script>
+      window.dataLayer = window.dataLayer || []
+      function gtag() {
+        dataLayer.push(arguments)
+      }
+      gtag('js', new Date())
+      gtag('config', 'G-C9SFKBBQ9J')
+    </script>
+    <script type="module" crossorigin="" src="/assets/index-BCdPLO9U.js"></script>
+    <link rel="stylesheet" crossorigin="" href="/assets/index-BFvwKjOk.css">
+  </head>
+  <body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root"></div>
+
+
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe
+        src="https://www.googletagmanager.com/ns.html?id=GTM-PPMDRSLT"
+        height="0"
+        width="0"
+        style="display: none; visibility: hidden"
+      ></iframe
+    ></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <!-- Dynamic script tags -->
+  
+
+</body></html>
